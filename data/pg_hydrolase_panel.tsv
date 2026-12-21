@@ -1,0 +1,53 @@
+pfam_acc	pfam_name	role	family_label	notes
+PF00959	Phage_lysozyme	catalytic	GH24 lysozyme	phage T4-type lysozyme (glycoside hydrolase family 24)
+PF01183	Glyco_hydro_25	catalytic	GH25 muramidase	GH25 lysozyme/muramidase; very common phage endolysin EAD
+PF00182	Glyco_hydro_19	catalytic	GH19 chitinase-like	glycoside hydrolase family 19
+PF01832	Glucosaminidase	catalytic	GH73 glucosaminidase	mannosyl-glycoprotein endo-beta-N-acetylglucosaminidase
+PF11860	Muramidase	catalytic	Muramidase	formerly DUF3380; muramidase domain of phage lysins
+PF13702	Lysozyme_like	catalytic	Lysozyme-like	lysozyme-like superfamily domain
+PF16754	Pesticin	catalytic	Pesticin (muramidase-like)	lysozyme-like bacteriocin with muramidase activity
+PF31186	Endolysin	catalytic	Endolysin	dedicated endolysin family
+PF31067	Endolysin_A	catalytic	Endolysin_A	dedicated endolysin family
+PF01510	Amidase_2	catalytic	Amidase_2 (MurNAc-LAA)	N-acetylmuramoyl-L-alanine amidase, PGRP-like
+PF01520	Amidase_3	catalytic	Amidase_3 (MurNAc-LAA)	N-acetylmuramoyl-L-alanine amidase
+PF05382	Amidase_5	catalytic	Amidase_5	bacteriophage peptidoglycan hydrolase (endolysin) amidase
+PF12671	Amidase_6	catalytic	Amidase_6	amidase domain, lysin-associated
+PF05257	CHAP	catalytic	CHAP	cysteine, histidine-dependent amidohydrolase/peptidase
+PF01551	Peptidase_M23	catalytic	M23/LytM peptidase	glycyl-glycine endopeptidase (lysostaphin-like)
+PF01427	Peptidase_M15	catalytic	M15 peptidase	D-Ala-D-Ala carboxypeptidase
+PF05951	Peptidase_M15_2	catalytic	M15_2 peptidase	M15 subfamily
+PF08291	Peptidase_M15_3	catalytic	M15_3 peptidase	M15 subfamily
+PF13539	Peptidase_M15_4	catalytic	M15_4 peptidase	M15 subfamily
+PF02557	VanY	catalytic	VanY (M15)	D-alanyl-D-alanine carboxypeptidase
+PF01464	SLT	catalytic	SLT transglycosylase	soluble lytic transglycosylase (goose-egg-white lysozyme-like)
+PF13406	SLT_2	catalytic	SLT_2 transglycosylase	SLT subfamily
+PF14718	SLT_L	catalytic	SLT_L transglycosylase	SLT subfamily
+PF06737	Transglycosylas	catalytic	Transglycosylase	lytic transglycosylase, SLT-related
+PF07486	Hydrolase_2	catalytic	Hydrolase_2 (CwlA-like)	cell-wall hydrolase / lysozyme-like
+PF01476	LysM	binding	LysM	peptidoglycan-binding CBD
+PF08239	SH3_3	binding	SH3b	bacterial SH3 cell-wall-binding domain
+PF06347	SH3_4	binding	SH3b	bacterial SH3 cell-wall-binding domain
+PF08460	SH3_5	binding	SH3b	bacterial SH3 cell-wall-binding domain
+PF01471	PG_binding_1	binding	PG_binding_1	putative peptidoglycan-binding domain
+PF08823	PG_binding_2	binding	PG_binding_2	putative peptidoglycan-binding domain
+PF09374	PG_binding_3	binding	PG_binding_3	putative peptidoglycan-binding domain
+PF12229	PG_binding_4	binding	PG_binding_4	putative peptidoglycan-binding domain
+PF21398	PG_binding_5	binding	PG_binding_5	putative peptidoglycan-binding domain
+PF01473	Choline_bind_1	binding	Choline-binding	choline-binding CBD (pneumococcal-type lysins)
+PF19085	Choline_bind_2	binding	Choline-binding	choline-binding CBD
+PF19127	Choline_bind_3	binding	Choline-binding	choline-binding CBD
+PF21540	Choline_bind_4	binding	Choline-binding	choline-binding CBD
+PF05036	SPOR	binding	SPOR	sporulation-related peptidoglycan-binding domain
+PF04531	Phage_holin_1	holin	Holin	lysis-cassette context marker
+PF23778	Phage_holin_2	holin	Holin	lysis-cassette context marker
+PF04971	Phage_holin_2_1	holin	Holin	lysis-cassette context marker
+PF10746	Phage_holin_2_2	holin	Holin	lysis-cassette context marker
+PF23987	Phage_holin_10	holin	Holin	lysis-cassette context marker
+PF04688	Holin_SPP1	holin	Holin (SPP1)	lysis-cassette context marker
+PF13272	Holin_2-3	holin	Holin	lysis-cassette context marker
+PF16936	Holin_9	holin	Holin	lysis-cassette context marker
+PF10960	Holin_BhlA	holin	Holin (BhlA)	lysis-cassette context marker
+PF05102	Holin_BlyA	holin	Holin (BlyA)	lysis-cassette context marker
+PF11351	GTA_holin_3TM	holin	Holin (3TM)	lysis-cassette context marker
+PF24205	Antiholin	holin	Antiholin	lysis-timing regulator
+PF03245	Phage_lysis	holin	Rz/Rz1 spanin	lysis-cassette context marker

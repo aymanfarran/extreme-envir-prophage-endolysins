@@ -1,0 +1,53 @@
+pfam_acc	pfam_name	role	family_label	n_hits	n_proteins	n_genomes	genome_prevalence_pct	n_genomes_hq	genome_prevalence_hq_pct
+PF01476	LysM	binding	LysM	75528	46783	12263	76.25	7261	80.29
+PF01551	Peptidase_M23	catalytic	M23/LytM peptidase	55941	55146	12287	76.40	7163	79.21
+PF01464	SLT	catalytic	SLT transglycosylase	35489	35427	11035	68.61	6698	74.07
+PF01471	PG_binding_1	binding	PG_binding_1	26900	22278	7691	47.82	4811	53.20
+PF05036	SPOR	binding	SPOR	24132	23405	8413	52.31	5025	55.57
+PF08239	SH3_3	binding	SH3b	20467	15806	7274	45.23	4337	47.96
+PF01520	Amidase_3	catalytic	Amidase_3 (MurNAc-LAA)	18153	18080	10457	65.02	6461	71.45
+PF01510	Amidase_2	catalytic	Amidase_2 (MurNAc-LAA)	11468	11400	6849	42.59	4358	48.19
+PF06347	SH3_4	binding	SH3b	9368	6583	4436	27.58	2771	30.64
+PF13406	SLT_2	catalytic	SLT_2 transglycosylase	7294	7186	4434	27.57	2805	31.02
+PF01832	Glucosaminidase	catalytic	GH73 glucosaminidase	5624	5618	3987	24.79	2427	26.84
+PF02557	VanY	catalytic	VanY (M15)	5150	5150	3625	22.54	2223	24.58
+PF07486	Hydrolase_2	catalytic	Hydrolase_2 (CwlA-like)	4346	4346	1952	12.14	1307	14.45
+PF12229	PG_binding_4	binding	PG_binding_4	3330	2554	1714	10.66	1102	12.19
+PF08291	Peptidase_M15_3	catalytic	M15_3 peptidase	3076	3074	2299	14.29	1426	15.77
+PF01427	Peptidase_M15	catalytic	M15 peptidase	2861	2619	2346	14.59	1606	17.76
+PF06737	Transglycosylas	catalytic	Transglycosylase	2642	2642	1155	7.18	822	9.09
+PF05257	CHAP	catalytic	CHAP	2452	2452	1652	10.27	1216	13.45
+PF13539	Peptidase_M15_4	catalytic	M15_4 peptidase	2382	2382	1737	10.80	1144	12.65
+PF01183	Glyco_hydro_25	catalytic	GH25 muramidase	2304	2301	1585	9.86	1282	14.18
+PF08823	PG_binding_2	binding	PG_binding_2	1975	1963	1813	11.27	1153	12.75
+PF05951	Peptidase_M15_2	catalytic	M15_2 peptidase	1827	1827	1370	8.52	833	9.21
+PF14718	SLT_L	catalytic	SLT_L transglycosylase	1573	1573	1541	9.58	1021	11.29
+PF01473	Choline_bind_1	binding	Choline-binding	1346	299	53	0.33	49	0.54
+PF00959	Phage_lysozyme	catalytic	GH24 lysozyme	1185	1179	887	5.52	675	7.46
+PF12671	Amidase_6	catalytic	Amidase_6	1086	1086	867	5.39	819	9.06
+PF09374	PG_binding_3	binding	PG_binding_3	836	828	737	4.58	480	5.31
+PF00182	Glyco_hydro_19	catalytic	GH19 chitinase-like	793	793	641	3.99	537	5.94
+PF04688	Holin_SPP1	holin	Holin (SPP1)	741	741	276	1.72	269	2.97
+PF19127	Choline_bind_3	binding	Choline-binding	659	262	45	0.28	43	0.48
+PF11351	GTA_holin_3TM	holin	Holin (3TM)	602	602	564	3.51	331	3.66
+PF13702	Lysozyme_like	catalytic	Lysozyme-like	540	540	332	2.06	311	3.44
+PF11860	Muramidase	catalytic	Muramidase	444	440	391	2.43	272	3.01
+PF31186	Endolysin	catalytic	Endolysin	400	397	346	2.15	224	2.48
+PF05382	Amidase_5	catalytic	Amidase_5	285	285	265	1.65	221	2.44
+PF10960	Holin_BhlA	holin	Holin (BhlA)	189	189	138	0.86	125	1.38
+PF03245	Phage_lysis	holin	Rz/Rz1 spanin	176	176	113	0.70	104	1.15
+PF04531	Phage_holin_1	holin	Holin	95	95	81	0.50	79	0.87
+PF16754	Pesticin	catalytic	Pesticin (muramidase-like)	77	77	72	0.45	67	0.74
+PF19085	Choline_bind_2	binding	Choline-binding	59	56	7	0.04	7	0.08
+PF13272	Holin_2-3	holin	Holin	58	58	54	0.34	45	0.50
+PF08460	SH3_5	binding	SH3b	47	29	17	0.11	12	0.13
+PF23987	Phage_holin_10	holin	Holin	42	41	33	0.21	27	0.30
+PF23778	Phage_holin_2	holin	Holin	25	25	24	0.15	19	0.21
+PF04971	Phage_holin_2_1	holin	Holin	19	19	13	0.08	12	0.13
+PF16936	Holin_9	holin	Holin	11	11	11	0.07	11	0.12
+PF05102	Holin_BlyA	holin	Holin (BlyA)	11	11	4	0.02	4	0.04
+PF10746	Phage_holin_2_2	holin	Holin	8	8	7	0.04	7	0.08
+PF21540	Choline_bind_4	binding	Choline-binding	7	1	1	0.01	0	0.00
+PF31067	Endolysin_A	catalytic	Endolysin_A	6	6	4	0.02	3	0.03
+PF24205	Antiholin	holin	Antiholin	2	2	2	0.01	1	0.01
+PF21398	PG_binding_5	binding	PG_binding_5	0	0	0	0.00	0	0.00

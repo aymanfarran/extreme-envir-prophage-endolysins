@@ -1,0 +1,36 @@
+evalue_cutoff	coverage	pct	measure
+10	any coverage	96.64556962025317	Candidates with a structural match
+10	≥ 50% query coverage	88.4493670886076	Candidates with a structural match
+10	≥ 70% query coverage	71.04430379746836	Candidates with a structural match
+1	any coverage	94.65189873417721	Candidates with a structural match
+1	≥ 50% query coverage	84.39873417721519	Candidates with a structural match
+1	≥ 70% query coverage	63.67088607594937	Candidates with a structural match
+0.1	any coverage	90.28481012658227	Candidates with a structural match
+0.1	≥ 50% query coverage	82.72151898734177	Candidates with a structural match
+0.1	≥ 70% query coverage	61.29746835443038	Candidates with a structural match
+0.001	any coverage	87.37341772151899	Candidates with a structural match
+0.001	≥ 50% query coverage	79.39873417721519	Candidates with a structural match
+0.001	≥ 70% query coverage	57.65822784810127	Candidates with a structural match
+1e-5	any coverage	80	Candidates with a structural match
+1e-5	≥ 50% query coverage	72.62658227848101	Candidates with a structural match
+1e-5	≥ 70% query coverage	49.68354430379747	Candidates with a structural match
+1e-10	any coverage	48.29113924050633	Candidates with a structural match
+1e-10	≥ 50% query coverage	41.77215189873418	Candidates with a structural match
+1e-10	≥ 70% query coverage	23.79746835443038	Candidates with a structural match
+1e-20	any coverage	11.487341772151899	Candidates with a structural match
+1e-20	≥ 50% query coverage	10.949367088607595	Candidates with a structural match
+1e-20	≥ 70% query coverage	3.259493670886076	Candidates with a structural match
+10	any coverage	100	Top-105 shortlist retained
+1	any coverage	100	Top-105 shortlist retained
+0.1	any coverage	100	Top-105 shortlist retained
+0.001	any coverage	96.19047619047619	Top-105 shortlist retained
+1e-5	any coverage	90.47619047619048	Top-105 shortlist retained
+1e-10	any coverage	71.42857142857143	Top-105 shortlist retained
+1e-20	any coverage	74.28571428571429	Top-105 shortlist retained
+10	≥ 50% query coverage	98.0952380952381	Top-105 shortlist retained
+1	≥ 50% query coverage	97.14285714285714	Top-105 shortlist retained
+0.1	≥ 50% query coverage	96.19047619047619	Top-105 shortlist retained
+0.001	≥ 50% query coverage	87.61904761904762	Top-105 shortlist retained
+1e-5	≥ 50% query coverage	85.71428571428571	Top-105 shortlist retained
+1e-10	≥ 50% query coverage	65.71428571428571	Top-105 shortlist retained
+1e-20	≥ 50% query coverage	76.19047619047619	Top-105 shortlist retained

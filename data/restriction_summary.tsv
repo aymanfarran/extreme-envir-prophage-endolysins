@@ -1,0 +1,7 @@
+Subset	Loci	Genomes	vOTUs	Candidates	vOTUs with no species-level match (%)	Clusters	Clusters with no reference protein (%)	Candidates with no reference match (%)	Leads scoring >= 8
+Full catalogue (as published)	8577	3569	5951	3160	99.6	1624	91.7	43.2	105
+≥ 2 callers	2375	1527	1795	1563	99.44	833	89.2	38.3	85
+CheckV medium quality or better	2684	1410	1820	1739	98.79	963	88	30.9	76
+≥ 2 callers and CheckV medium quality or better	1246	964	984	1006	99.09	616	87.2	29.3	59
+All three callers and CheckV medium quality or better	267	260	207	236	99.52	153	81.7	26.3	15
+CheckV high quality or complete	277	228	218	180	99.08	136	75.7	23.3	5
