@@ -15,7 +15,7 @@ reservoir of candidate endolysins*.
 ## Pipeline order
 
 1. **References and databases** — `01_download_refs.sh`, `05_get_pfam.sh`, `build_refdb.sbatch` (RefSeq viral), `build_refdb2.sbatch` (INPHARED), `foldseek_new.sbatch` (Foldseek and the PDB database)
-2. **Genomes** — `06_download_mags.sh`, `download_hq.sbatch`
+2. **Genomes** — `06_download_mags.sh`, `download_hq.sbatch`; `checkm2_pl.sbatch` scores completeness and contamination of the thirteen Pink Lake isolate assemblies
 3. **Prophage prediction** — `02_genomad_array.sbatch`, `03_virsorter2_array.sbatch`, `vs2_provirus.sbatch`, `04_prokka_phispy_array.sbatch`, `tierA_all7.sbatch`, `pl_detect.sbatch`
 4. **Merging** — `09_consensus.sbatch` → `consensus.py`, `consensus_pl.py`
 5. **Boundary refinement** — `10_checkv.sbatch`, `checkv_all.sbatch`, `checkv_trim.sbatch`, `retrim.py`, `retrim_pl.py`
