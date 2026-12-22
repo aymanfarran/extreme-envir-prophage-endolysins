@@ -1,3 +1,14 @@
 .DS_Store
 .Rhistory
 *.Rproj.user
+
+# Generated figure output
+panels/*
+!panels/.gitkeep
+supp/*
+!supp/.gitkeep
+manuscript/*
+!manuscript/.gitkeep
+figures/
+source_data/
+supp_data_xlsx/

@@ -10,7 +10,7 @@ genomes from seven extreme habitats.
 | Directory | Contents |
 |---|---|
 | `pipeline/` | Cluster scripts for prophage prediction, boundary refinement, species clustering, the peptidoglycan-hydrolase census, candidate definition, novelty assessment, structural comparison and ranking |
-| `figures/` | R scripts that build every main and supplementary figure and table from the files in `data/` |
+| `scripts/` | R scripts that build every main and supplementary figure and table from the files in `data/` |
 | `data/` | Derived datasets, sequence-similarity network data and phylogenetic trees used for figure generation |
 
 ## Pipeline order
@@ -35,17 +35,20 @@ by `integrase.sbatch` and `intro_xtab.py`.
 
 ## Figures
 
-The R scripts in `figures/` generate individual figure panels or complete
+The R scripts in `scripts/` generate individual figure panels or complete
 figures. Main figure panels are assembled using `assemble_fig1.R` through
 `assemble_fig5.R`. For example, run the following commands from the repository
 root:
 
 ```
-Rscript figures/fig1a_provenance.R
-Rscript figures/assemble_fig1.R
+Rscript scripts/fig1a_provenance.R
+Rscript scripts/assemble_fig1.R
 ```
 
-Figure generation requires a UTF-8 locale.
+Panels are written to `panels/`, assembled main figures to `figures/` and
+supplementary figures to `supp/`. Every script resolves its paths relative to
+the repository root, so run them from there. Figure generation requires a UTF-8
+locale.
 
 ## Configuration
 
