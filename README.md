@@ -64,9 +64,11 @@ environment variables, which must be set before running the relevant scripts:
 
 Slurm directives are kept as they were run, including `--partition=batch` and the
 array sizes; adjust them for your scheduler. Job logs are written to `logs/`
-relative to the submission directory, so submit from `PROJECT_ROOT` or create
-`logs/` first. Tool and database versions for every step are given in
-Supplementary Data 11 of the paper.
+relative to the submission directory. Submit jobs from `PROJECT_ROOT` and ensure
+that the `logs/` directory exists before execution. Tool and database versions
+for every step are given in Supplementary Data 11 of the paper.
+
+## Data
 
 The `data/edges.tsv` file contains the sequence-alignment relationships used to
 construct the sequence-similarity network in Supplementary Fig. 6. It is
@@ -78,8 +80,6 @@ Two files in `data/` are easily confused: `master_locus_table_all.tsv` holds the
 `master_locus_table.tsv` holds the same loci before refinement, keyed on the
 pre-trim identifiers. The latter supplies the "before trimming" values in
 Supplementary Fig. 4.
-
-## Data
 
 Public genomes analysed in this study were obtained from the Extreme Environment
 Microbiome Catalog (EEMC), available through CNGBdb under accession CNP0007106.
